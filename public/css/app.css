@@ -1,1 +1,102 @@
+@import url('https://fonts.googleapis.com/css2?family=Honk:MORF,SHLN@16,45.9&family=Quantico:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Jacquard+12&family=Quantico:ital,wght@0,400;0,700;1,400;1,700&display=swap');
 
+
+
+
+
+
+body {
+    margin:0;
+    padding:0;
+    background-color: rgb(0, 0, 0);
+    color: white;
+    font-family: "Share Tech", sans-serif;
+    font-size: 25px;
+    text-align: center;
+}
+
+
+h1 {
+    margin-top: 100px;
+    margin-bottom: -20px;
+    font-size: 7rem;
+    text-align: center;
+    color: rgb(255, 255, 255);
+    font-family:"Jacquard 12", system-ui;
+   
+}
+
+div {
+  position: center;
+  top: calc(25% - 5px);
+  left: calc(40% - 5px);
+  width: 7000px;
+
+  height: 0px;
+  border-radius: 50%;
+ 
+  box-shadow:
+    0 0 60px 30px #fff,
+    0 0 100px 60px rgb(255, 0, 157),
+    0 0 140px 90px rgb(190, 0, 253);
+} 
+
+
+h2 {
+    margin-top: 200px;
+    font-size: 30px;
+    text-align: center;
+    color: rgb(117, 117, 117);
+    font-family:"Quantico", sans-serif;
+}
+
+.descricao {
+    margin-top: 400px;
+    font-size: 25px;
+    text-align: center;
+    color: white;
+    margin-bottom: 50px;
+}
+
+.button1 {
+    color: rgb(255, 221, 0); 
+    margin-top: 50px;
+    margin: 0 auto;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    text-decoration: none;
+}
+
+.button2 {
+    color: rgb(255, 221, 0);
+    margin-top: 50px;
+    margin: 0 auto;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    text-decoration: none;
+}
+
+.button3 {
+    color: rgb(255, 221, 0);
+    margin-top: 50px;
+    margin: 0 auto;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: wavy;
+    background-color: rgb(255, 221, 0);
+    color: rgb(14, 0, 81);
+}
